@@ -31,6 +31,7 @@ struct HomeView: View {
                     }
                     .frame(width: geo.size.width, height: geo.size.height * 0.85)
                     
+                    
                     HStack {
                         Button {
                             

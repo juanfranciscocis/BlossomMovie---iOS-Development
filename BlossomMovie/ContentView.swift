@@ -23,6 +23,13 @@ struct ContentView: View {
                 Text(Constants.downloadString)
             }
         }
+        
+        .onAppear{
+            if let config = APIConfig.shared {
+                print("TMDB Base URL: \(config.tmdbBaseURL)")
+                print("TMDB API Key: \(config.tmbdAPIKey)")
+            }
+        }
     }
 }
 
